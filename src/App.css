@@ -1,0 +1,51 @@
+.meme {
+  position: relative;
+  width: 60%;
+  max-width: 500px;
+  max-height: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.meme > img{
+  margin: auto;
+  height: 500px;
+  max-width: 500px;
+  text-align: center;
+}
+
+.meme > h2 {
+  position: absolute;
+  width: 80%;
+  text-align: center;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 15px 0;
+  font-family: impact, sans-seref;
+  padding: 0 5px;
+  text-transform: uppercase;
+  color: white;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.meme > .bottom{
+  bottom: 0;
+}
+
+.meme > .top{
+  top: 0;
+}
+
+form{
+  padding-top: 25px;
+  text-align: center;
+}
+
+
+.julio{
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+  background-color: cadetblue;
+}
